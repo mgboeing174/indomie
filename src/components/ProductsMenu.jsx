@@ -117,13 +117,13 @@ export default function ProductsMenu({ onSelectDish, onOpenReservation }) {
                 {/* Center Bowl Showcase with 3D floating animation on hover */}
                 <div className="relative py-8 flex items-center justify-center">
                   <div 
-                    className="w-48 h-48 rounded-full blur-2xl opacity-20 transition-all duration-500 group-hover:opacity-60"
+                    className="absolute inset-0 m-auto w-48 h-48 rounded-full blur-2xl opacity-20 transition-all duration-500 group-hover:opacity-60 pointer-events-none"
                     style={{ backgroundColor: dish.accentColor }}
                   />
                   <img
                     src={dish.image}
                     alt={dish.name}
-                    className="relative z-10 w-56 sm:w-64 h-56 sm:h-64 object-contain bowl-shadow transition-transform duration-700 ease-out group-hover:scale-110 group-hover:-rotate-3"
+                    className="relative z-10 w-56 sm:w-64 h-56 sm:h-64 object-contain mx-auto bowl-shadow transition-transform duration-700 ease-out group-hover:scale-110 group-hover:-rotate-3"
                   />
                 </div>
 

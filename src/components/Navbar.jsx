@@ -305,29 +305,6 @@ export default function Navbar({ onOpenReservation, activeDish }) {
             </button>
           </div>
         </div>
-
-        {/* Mobile Horizontal Swipeable iPhone Pill Strip */}
-        <div className="md:hidden mt-2.5 px-4">
-          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar snap-x snap-mandatory p-1 rounded-full bg-black/45 backdrop-blur-2xl border border-white/10">
-            {NAV_LINKS.map((link, idx) => (
-              <a
-                key={link.id}
-                href={link.href}
-                onClick={(e) => {
-                  e.preventDefault();
-                  handleNavClick(link.href, idx);
-                }}
-                className={`snap-center shrink-0 px-3.5 py-1.5 rounded-full text-[11px] tracking-[0.14em] uppercase font-medium whitespace-nowrap transition-all duration-300 ${
-                  activeIndex === idx
-                    ? 'bg-amber-300/20 text-amber-200 border border-amber-300/40'
-                    : 'text-[#DCD4C7]/80'
-                }`}
-              >
-                {link.label}
-              </a>
-            ))}
-          </div>
-        </div>
       </header>
 
       {/* iPhone-style Spring Slide-Over Sheet Menu */}
