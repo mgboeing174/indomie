@@ -1,0 +1,114 @@
+@font-face {
+  font-family: 'Gang of Three';
+  src: url('/fonts/go3v2.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-font: 'Gang of Three', serif;
+}
+
+/* Custom scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111315;
+}
+::-webkit-scrollbar-thumb {
+  background: #4A3A2C;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Typography styles */
+.font-oriental {
+  font-family: 'Gang of Three', serif;
+  letter-spacing: 0.08em;
+}
+
+.font-serif-luxury {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Grain overlay */
+.bg-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Soft ambient lighting */
+.ambient-glow {
+  box-shadow: 0 0 60px -10px rgba(212, 175, 55, 0.25);
+}
+
+.wood-shadow {
+  filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.65)) drop-shadow(0 10px 15px rgba(0, 0, 0, 0.4));
+}
+
+.bowl-shadow {
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.7)) drop-shadow(0 6px 12px rgba(0, 0, 0, 0.5));
+}
+
+/* Luxury button styling */
+.btn-gold {
+  background: linear-gradient(135deg, #D4AF37 0%, #AA820A 100%);
+  color: #121417;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, #E5C358 0%, #C4971E 100%);
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-wood {
+  background: linear-gradient(180deg, #442514 0%, #2A140A 100%);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: #EDE8DF;
+  transition: all 0.3s ease;
+}
+
+.btn-wood:hover {
+  border-color: #D4AF37;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
+}
+
+/* Steam animation */
+@keyframes steamDrift {
+  0% {
+    transform: translateY(0) scaleX(1) scaleY(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(-40px) scaleX(1.4) scaleY(1.2);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(-80px) scaleX(1.8) scaleY(1.4);
+    opacity: 0;
+  }
+}
+
+.steam-particle {
+  animation: steamDrift 3.5s infinite ease-out;
+}
