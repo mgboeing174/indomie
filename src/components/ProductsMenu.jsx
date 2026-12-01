@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { DISHES } from '../data/dishes';
-import { Flame, Sparkles, Plus, Check, ArrowRight, Eye } from 'lucide-react';
+import { Flame, ArrowRight, Eye } from 'lucide-react';
 
 export default function ProductsMenu({ onSelectDish, onOpenReservation }) {
   const [activeCategory, setActiveCategory] = useState('ALL');
@@ -33,10 +33,9 @@ export default function ProductsMenu({ onSelectDish, onOpenReservation }) {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 pb-8 border-b border-white/10 gap-6">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 mb-3 rounded-full border border-amber-300/30 bg-black/40 text-amber-300 text-xs tracking-[0.25em] uppercase font-sans">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Curated Epicurean Menu</span>
-            </div>
+            <span className="text-xs tracking-[0.28em] text-amber-300/90 uppercase font-sans block mb-3">
+              Curated Epicurean Menu
+            </span>
             <h2 className="font-oriental text-4xl sm:text-5xl lg:text-6xl text-[#F5EFEB] tracking-wide">
               THE IMPERIAL COLLECTION
             </h2>
@@ -83,8 +82,8 @@ export default function ProductsMenu({ onSelectDish, onOpenReservation }) {
 
                 {/* Top Card Info */}
                 <div>
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="text-[11px] font-sans tracking-[0.2em] uppercase text-amber-300/80 px-2.5 py-1 rounded-full bg-white/5 border border-white/10">
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="text-[11px] font-sans tracking-[0.22em] uppercase text-amber-300/80">
                       {dish.category}
                     </span>
                     <span className="font-oriental text-2xl text-amber-200">
@@ -127,22 +126,15 @@ export default function ProductsMenu({ onSelectDish, onOpenReservation }) {
                   />
                 </div>
 
-                {/* Description & Tasting Tags */}
+                {/* Description & Tasting Notes */}
                 <div>
                   <p className="text-xs sm:text-sm text-[#A89E92] leading-relaxed mb-4 font-sans line-clamp-2">
                     {dish.tagline}
                   </p>
 
-                  <div className="flex flex-wrap gap-1.5 mb-6">
-                    {dish.tastingNotes.slice(0, 3).map((note) => (
-                      <span
-                        key={note}
-                        className="text-[10px] tracking-wider uppercase font-sans px-2.5 py-1 rounded-md bg-white/5 text-[#D4AF37] border border-amber-400/20"
-                      >
-                        {note}
-                      </span>
-                    ))}
-                  </div>
+                  <p className="text-[11px] tracking-[0.14em] uppercase font-sans text-[#D4AF37]/90 mb-6">
+                    {dish.tastingNotes.slice(0, 3).join(' · ')}
+                  </p>
 
                   {/* Action Buttons */}
                   <div className="grid grid-cols-2 gap-3 pt-3 border-t border-white/10">

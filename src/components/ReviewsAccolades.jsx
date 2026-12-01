@@ -1,6 +1,6 @@
 import React from 'react';
 import { REVIEWS } from '../data/dishes';
-import { Star, Award, Quote } from 'lucide-react';
+import { Star, Quote } from 'lucide-react';
 
 export default function ReviewsAccolades() {
   return (
@@ -13,10 +13,9 @@ export default function ReviewsAccolades() {
         
         {/* Header */}
         <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 mb-3 rounded-full border border-amber-300/30 bg-black/40 text-amber-300 text-xs tracking-[0.25em] uppercase font-sans">
-            <Award className="w-3.5 h-3.5" />
-            <span>Critically Acclaimed</span>
-          </div>
+          <span className="text-xs tracking-[0.28em] text-amber-300/90 uppercase font-sans block mb-3">
+            Critically Acclaimed
+          </span>
           <h2 className="font-oriental text-4xl sm:text-5xl lg:text-6xl text-[#F5EFEB] tracking-wide mb-4">
             ECHOES FROM THE WORLD'S PALATES
           </h2>

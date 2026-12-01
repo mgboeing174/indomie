@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { X, Calendar, MapPin, Phone } from 'lucide-react';
+import { X, Calendar } from 'lucide-react';
 
 const NAV_LINKS = [
   { id: 'experience', label: 'The Craft', href: '#experience' },
@@ -369,39 +369,6 @@ export default function Navbar({ onOpenReservation, activeDish }) {
                   </div>
                 </a>
               ))}
-            </div>
-
-            <div className="mt-8 pt-6 border-t border-white/10 space-y-5">
-              <div>
-                <h4 className="font-oriental text-lg text-amber-300 mb-1.5">
-                  Imperial Chinese Gastronomy
-                </h4>
-                <p className="text-xs text-[#C4AF9A] leading-relaxed font-sans">
-                  Where ancient imperial Chinese noodle traditions converge with warm, attentive modern dining.
-                </p>
-              </div>
-
-              <div className="space-y-2 text-xs text-[#EDE8DF]/80 font-sans">
-                <div className="flex items-center gap-2.5">
-                  <MapPin className="w-4 h-4 text-amber-300 shrink-0" />
-                  <span>88 Mist Pavilion Road, Culinary District</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-amber-300 shrink-0" />
-                  <span>+1 (800) 888-INDOMIE · Reservations Desk</span>
-                </div>
-              </div>
-
-              <button
-                onClick={() => {
-                  setIsMenuOpen(false);
-                  onOpenReservation(activeDish);
-                }}
-                className="w-full py-3.5 rounded-full text-xs font-semibold tracking-widest uppercase btn-gold flex items-center justify-center gap-2"
-              >
-                <Calendar className="w-4 h-4" />
-                <span>Reserve Dining Table</span>
-              </button>
             </div>
           </div>
 
