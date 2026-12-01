@@ -59,18 +59,18 @@ export default function ReviewsAccolades() {
         </div>
 
         {/* Brand Seals row */}
-        <div className="mt-16 pt-12 border-t border-white/10 flex flex-wrap items-center justify-around gap-8 opacity-60 filter grayscale hover:grayscale-0 transition-all">
-          <div className="flex items-center gap-2 font-oriental text-lg tracking-widest text-white/80">
+        <div className="mt-16 pt-12 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 lg:flex lg:items-center lg:justify-around gap-6 opacity-60 filter grayscale hover:grayscale-0 transition-all text-center">
+          <div className="font-oriental text-base sm:text-lg tracking-widest text-white/80">
             ★ MICHELIN GUIDE 2026
           </div>
-          <div className="flex items-center gap-2 font-oriental text-lg tracking-widest text-white/80">
+          <div className="font-oriental text-base sm:text-lg tracking-widest text-white/80">
             ★ RELAIS & CHÂTEAUX
           </div>
-          <div className="flex items-center gap-2 font-oriental text-lg tracking-widest text-white/80">
-            ★ WORLD'S 50 BEST RESTAURANTS
+          <div className="font-oriental text-base sm:text-lg tracking-widest text-white/80">
+            ★ WORLD'S 50 BEST
           </div>
-          <div className="flex items-center gap-2 font-oriental text-lg tracking-widest text-white/80">
-            ★ ARCHITECTURAL DIGEST SANCTUARY
+          <div className="font-oriental text-base sm:text-lg tracking-widest text-white/80">
+            ★ ARCHITECTURAL DIGEST
           </div>
         </div>
 
